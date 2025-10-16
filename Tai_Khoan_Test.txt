@@ -1,0 +1,5 @@
+1. Quyền Admin: admin/123123
+2. Quyền nhân viên: nhanvien/123123
+3. Quyền quản lý: quanly/123123
+4. Quyền quản lý kho: quanlykho/123123
+5. Quyền quản lý kinh doanh: quanlykd/123123

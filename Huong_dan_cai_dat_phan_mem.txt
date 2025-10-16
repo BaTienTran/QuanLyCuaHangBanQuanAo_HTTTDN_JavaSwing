@@ -1,0 +1,6 @@
+Bước 1: Tải đồ án HeThongQuanLyCuaHangBanQuanAo
+Bước 2: Giải nén file
+Bước 3: Mở file bằng phần mềm Netbean.
+Bước 4: Import các thư viện ở src/lib (nên dùng jdk 22)
+Bước 5: Mở Apache và import file quanlycuahangbanquanao.sql
+Bước 6: Run chương trình....
